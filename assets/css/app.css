@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@source "../../layouts";
+@source "../../data";
+
+@theme {
+  --font-sans: "Space Grotesk", "Segoe UI", sans-serif;
+  --font-serif: "Space Grotesk", "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", "SFMono-Regular", monospace;
+}

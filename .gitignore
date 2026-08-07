@@ -4,6 +4,8 @@
 /resources/_gen/
 /assets/jsconfig.json
 hugo_stats.json
+/node_modules/
+/static/css/site.css
 
 # Executable may be added to repository
 hugo.exe

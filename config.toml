@@ -1,20 +1,24 @@
 baseURL = 'https://www.tormakristof.eu/'
-languageCode = 'en-us'
-title = 'LandingPage'
-theme = "bootstrap-bp-hugo-startpage"
-copyright = "Kristof Torma"
+locale = 'en-us'
+title = 'Kristof Torma'
 enableRobotsTXT = true
-pygmentsCodeFences = true
-
-[Author]  
-  name = "Kristof Torma"
+disableKinds = ['taxonomy', 'term', 'RSS', 'section']
+summaryLength = 25
 
 [params]
-  description = "Have a look!"
-  startPageColumns = true
-  welcomeText = "Welcome!"
+  description = 'Platform engineer and technical lead focused on Kubernetes, cloud automation, and internal tooling.'
+  author = 'Kristof Torma'
+  headline = 'Mostly platform engineering, automation, and making infra less annoying to work with.'
 
-[[params.searchEngines]]
-  name = "DuckDuckGo"
-  activated = true
-  url = "https://duckduckgo.com/"
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[minify]
+  disableCSS = false
+  disableHTML = false
+  disableJS = false
+  disableJSON = false
+  disableSVG = false
+  disableXML = false

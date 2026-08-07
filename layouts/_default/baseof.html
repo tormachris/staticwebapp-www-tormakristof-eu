@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
+    <meta name="description" content="{{ .Site.Params.description }}">
+    <meta name="author" content="{{ .Site.Params.author }}">
+    <meta name="theme-color" content="#0c0a09">
+    <meta property="og:title" content="{{ .Site.Title }}">
+    <meta property="og:description" content="{{ .Site.Params.description }}">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{ .Permalink }}">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
+    <link rel="icon" href="{{ "favicon.ico" | relURL }}">
+  </head>
+  <body class="min-h-screen bg-stone-100 text-stone-950 antialiased selection:bg-lime-300 selection:text-stone-950">
+    <div class="relative isolate overflow-hidden bg-[radial-gradient(circle_at_top_left,_rgba(132,204,22,0.2),_transparent_28%),radial-gradient(circle_at_85%_15%,_rgba(14,165,233,0.12),_transparent_24%),linear-gradient(180deg,#f5f5f4_0%,#f7f7f5_50%,#eeece6_100%)]">
+      <div class="absolute inset-0 -z-10 bg-[linear-gradient(to_right,rgba(28,25,23,0.06)_1px,transparent_1px),linear-gradient(to_bottom,rgba(28,25,23,0.06)_1px,transparent_1px)] bg-[size:4.5rem_4.5rem] [mask-image:radial-gradient(circle_at_center,black,transparent_85%)]"></div>
+      {{ block "main" . }}{{ end }}
+    </div>
+  </body>
+</html>

@@ -1,0 +1,77 @@
+name: Kristof Torma
+role: Platform engineer, technical lead
+location: Hungary
+website: https://www.tormakristof.eu
+tagline: I build platforms and tooling for teams shipping on Kubernetes.
+intro:
+  - Platform engineering and internal tooling at Nokia.
+highlights:
+  - title: Current work
+    text: Kubernetes, AWS, Azure.
+  - title: Team focus
+    text: Self-service tools and faster delivery.
+  - title: Since 2024
+    text: Technical lead for the DevOps team.
+experience:
+  - company: Nokia
+    role: DevOps Engineer
+    period: March 2022 to present
+    summary: Platform engineering, Kubernetes, and internal tooling for developer teams.
+    achievements:
+      - Built self-service tools that cut down manual platform requests.
+      - Designed an internal API for creating Kubernetes clusters in AWS and Azure through Pulumi.
+      - Helped shape the team's Kubernetes practice and day-to-day platform direction.
+      - Reduced waste in AWS by cleaning up unused resources.
+outsideWork:
+  - name: Ctrl-Alt-GG
+    type: LAN community
+    summary: A community project around LAN events, games, and the site that brings it together.
+    url: https://www.ctrl-alt-gg.hu/
+    label: Visit Ctrl-Alt-GG
+strengths:
+  - title: Platforms
+    items:
+      - Kubernetes
+      - AWS
+      - Azure
+      - Pulumi
+      - Terraform
+      - Ansible
+  - title: Automation
+    items:
+      - Python
+      - Flask
+      - Celery
+      - Internal APIs
+      - Self-service tooling
+  - title: Delivery
+    items:
+      - GitHub Actions
+      - GitLab CI
+      - Jenkins
+      - Delivery pipelines
+      - Docs that people can use
+  - title: Infrastructure
+    items:
+      - Linux
+      - Networking
+      - Hyper-V
+      - KVM
+education:
+  - title: MSc, Computer Engineering
+    institution: Budapest University of Technology and Economics
+    period: February 2020 to January 2022
+  - title: BSc, Computer Engineering
+    institution: Budapest University of Technology and Economics
+    period: September 2016 to January 2020
+links:
+  - label: CV
+    value: cv.tormakristof.eu
+    url: https://cv.tormakristof.eu
+principles:
+  - title: Cut the repeat work
+    text: If something keeps landing in a queue, it probably wants tooling.
+  - title: Keep it calm
+    text: Good platform work should feel boring in the best possible way.
+  - title: Build for humans
+    text: The system matters, but the people using it matter more.

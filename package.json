@@ -1,0 +1,15 @@
+{
+  "name": "tormakristof-eu",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal site for Kristof Torma built with Hugo and Tailwind CSS v4.",
+  "scripts": {
+    "build": "npm run build:css && hugo --minify",
+    "build:css": "mkdir -p ./static/css && tailwindcss -i ./assets/css/app.css -o ./static/css/site.css --minify",
+    "watch:css": "mkdir -p ./static/css && tailwindcss -i ./assets/css/app.css -o ./static/css/site.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.12",
+    "tailwindcss": "^4.1.12"
+  }
+}
