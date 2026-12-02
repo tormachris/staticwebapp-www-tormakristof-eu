@@ -1,13 +1,13 @@
 baseURL = 'https://www.tormakristof.eu/'
 locale = 'en-us'
-title = 'Kristof Torma'
+title = 'Kristóf Torma'
 enableRobotsTXT = true
 disableKinds = ['taxonomy', 'term', 'RSS', 'section']
 summaryLength = 25
 
 [params]
-  description = 'Platform engineer and technical lead focused on Kubernetes, cloud automation, and internal tooling.'
-  author = 'Kristof Torma'
+  description = 'Kristóf Torma is a DevOps engineer and Scrum Master at Nokia who helps organize Ctrl-Alt-GG LAN parties.'
+  author = 'Kristóf Torma'
   headline = 'Mostly platform engineering, automation, and making infra less annoying to work with.'
 
 [markup]

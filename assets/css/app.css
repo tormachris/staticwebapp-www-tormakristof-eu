@@ -3,8 +3,33 @@
 @source "../../layouts";
 @source "../../data";
 
+/* One column up to 650px wide, two columns above it. */
+@custom-variant wide (@media (width > 650px));
+
+:root {
+  color-scheme: light dark;
+  --page: #DCE7F5;  /* page background */
+  --ink: #16243C;   /* name and introduction */
+  --muted: #34445E; /* work example and caption */
+  --link: #214F9F;  /* underlined event link */
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #15233A;
+    --ink: #F1F6FF;
+    --muted: #C2D0E6;
+    --link: #A6C4FF;
+  }
+}
+
+@theme inline {
+  --color-page: var(--page);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-link: var(--link);
+}
+
 @theme {
-  --font-sans: "Space Grotesk", "Segoe UI", sans-serif;
-  --font-serif: "Space Grotesk", "Segoe UI", sans-serif;
-  --font-mono: "IBM Plex Mono", "SFMono-Regular", monospace;
+  --font-sans: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
 }
