@@ -9,7 +9,7 @@
   {{ with $profile.event }}
   <a href="{{ .url }}" aria-labelledby="event-link-name" class="block focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-link">
     <figure>
-      <img src="{{ .photo.src | relURL }}" width="840" height="630" alt="{{ .photo.alt }}" class="block h-auto w-full">
+      <img src="{{ .photo.src | relURL }}" width="840" height="473" alt="{{ .photo.alt }}" class="block h-auto w-full">
       <figcaption class="mt-[10px] text-[15px] leading-[1.45] text-muted">{{ .caption.before }}<span id="event-link-name" class="font-semibold text-link underline underline-offset-2">{{ .caption.link }}</span>{{ .caption.after }}</figcaption>
     </figure>
   </a>
