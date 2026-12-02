@@ -1,6 +1,6 @@
 name: Kristóf Torma
 intro: I’m a DevOps engineer and Scrum Master at Nokia.
-work: I designed an API so developers can create their own Kubernetes clusters on AWS and Azure.
+work: Most days, I work on platform engineering and automation, making infrastructure easier for developers to use.
 event:
   url: https://www.ctrl-alt-gg.hu/en/
   # The caption is one sentence, split so the template can underline the
